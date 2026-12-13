@@ -59,4 +59,6 @@ Please ensure your code adheres to our coding standards and passes all tests bef
 ## Author
 This project is maintained by [Elsayed Elmandoh](https://www.linkedin.com/in/elsayed-elmandoh-77544428a/), an AI Engineer with interests in Machine Learning, Deep Learning, and NLP. You can connect with Elsayed on LinkedIn or follow him on [Twitter](https://twitter.com/elsayedelmandoo) for updates on AI and data science.
 
+Portfolio: [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+
 Happy coding!

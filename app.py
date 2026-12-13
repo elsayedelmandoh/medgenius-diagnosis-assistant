@@ -225,6 +225,6 @@ with tab_results:
         "Add those two weight files and the project's own prediction and detection path works again."
     )
     st.caption(
-        "Project: github.com/elsayedelmandoh/Medgenius - MRI classification and detection, UI/UX research "
+        "Project: github.com/elsayedelmandoh/medgenius-diagnosis-assistant - MRI classification and detection, UI/UX research "
         "and the surrounding app concept."
     )
